@@ -1,5 +1,25 @@
 [
   {
+    "id": "history-forcing",
+    "title": "History Forcing: Distilling History-Dependent Continuations for Long-Horizon Video World Models",
+    "authors": "H Kuang, C Wang, Y He, W Wang, Y Zhao, Z Chen, Z Huang, Y Yang, X He, F Chen, B Zhuang",
+    "self_index": 5,
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "topic": "generation",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2611.02782",
+      "Project": "https://ziplab.co/History-Forcing-Project-Page/",
+      "Code": "https://github.com/ziplab/History-Forcing"
+    },
+    "cofirst_indices": [
+      0,
+      1
+    ],
+    "image": "https://ziplab.co/History-Forcing-Project-Page/assets/images/overview.webp?v=535083614a0c",
+    "image_alt": "History Forcing method overview: distilling history-dependent continuations for long-horizon video world models"
+  },
+  {
     "id": "hla-wm",
     "title": "HLA-WM: Hybrid Linear Attention for Long-Horizon Video World Models",
     "authors": "Z Chen, F Chen, X Lin, X Wu, J He, J Cai, B Zhuang",

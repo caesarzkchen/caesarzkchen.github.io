@@ -86,5 +86,11 @@
     "source_url": "https://yuanyu0.github.io/DASA/assets/thumbs/figure-02.webp",
     "paper_url": "https://arxiv.org/abs/2610.26262",
     "conference_url": "https://neurips.cc/virtual/2026/poster/154629"
+  },
+  "history-forcing": {
+    "type": "original method figure from official project page",
+    "source_url": "https://ziplab.co/History-Forcing-Project-Page/assets/images/overview.webp?v=535083614a0c",
+    "paper_url": "https://arxiv.org/abs/2611.02782",
+    "note": "Official hosted image referenced directly; local download pending network availability."
   }
 }
