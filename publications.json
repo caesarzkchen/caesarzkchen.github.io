@@ -1,5 +1,37 @@
 [
   {
+    "id": "hla-wm",
+    "title": "HLA-WM: Hybrid Linear Attention for Long-Horizon Video World Models",
+    "authors": "Z Chen, F Chen, X Lin, X Wu, J He, J Cai, B Zhuang",
+    "self_index": 0,
+    "year": 2027,
+    "venue": "ICLR",
+    "topic": "generation",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2610.05739",
+      "Project": "https://caesarhhh.github.io/hla-wm/",
+      "Code": "https://github.com/Caesarhhh/HLA_"
+    },
+    "image": "assets/papers/hla-wm.webp",
+    "image_alt": "Method overview: HLA-WM: Hybrid Linear Attention for Long-Horizon Video World Models"
+  },
+  {
+    "id": "hla",
+    "title": "HLA: Expressive Hybrid Linear Attention via Chunk-Wise Dynamic Mixing",
+    "authors": "Z Chen, X Lin, X Wu, J He, J Cai, B Zhuang",
+    "self_index": 0,
+    "year": 2027,
+    "venue": "ICLR",
+    "topic": "generation reasoning",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2610.05842",
+      "Project": "https://caesarhhh.github.io/hla/",
+      "Code": "https://github.com/Caesarhhh/HLA_"
+    },
+    "image": "assets/papers/hla.webp",
+    "image_alt": "Method overview: HLA: Expressive Hybrid Linear Attention via Chunk-Wise Dynamic Mixing"
+  },
+  {
     "id": "history-forcing",
     "title": "History Forcing: Distilling History-Dependent Continuations for Long-Horizon Video World Models",
     "authors": "H Kuang, C Wang, Y He, W Wang, Y Zhao, Z Chen, Z Huang, Y Yang, X He, F Chen, B Zhuang",
@@ -18,38 +50,6 @@
     ],
     "image": "https://ziplab.co/History-Forcing-Project-Page/assets/images/overview.webp?v=535083614a0c",
     "image_alt": "History Forcing method overview: distilling history-dependent continuations for long-horizon video world models"
-  },
-  {
-    "id": "hla-wm",
-    "title": "HLA-WM: Hybrid Linear Attention for Long-Horizon Video World Models",
-    "authors": "Z Chen, F Chen, X Lin, X Wu, J He, J Cai, B Zhuang",
-    "self_index": 0,
-    "year": 2026,
-    "venue": "arXiv preprint",
-    "topic": "generation",
-    "links": {
-      "Paper": "https://arxiv.org/abs/2610.05739",
-      "Project": "https://caesarhhh.github.io/hla-wm/",
-      "Code": "https://github.com/Caesarhhh/HLA_"
-    },
-    "image": "assets/papers/hla-wm.webp",
-    "image_alt": "Method overview: HLA-WM: Hybrid Linear Attention for Long-Horizon Video World Models"
-  },
-  {
-    "id": "hla",
-    "title": "HLA: Expressive Hybrid Linear Attention via Chunk-Wise Dynamic Mixing",
-    "authors": "Z Chen, X Lin, X Wu, J He, J Cai, B Zhuang",
-    "self_index": 0,
-    "year": 2026,
-    "venue": "arXiv preprint",
-    "topic": "generation reasoning",
-    "links": {
-      "Paper": "https://arxiv.org/abs/2610.05842",
-      "Project": "https://caesarhhh.github.io/hla/",
-      "Code": "https://github.com/Caesarhhh/HLA_"
-    },
-    "image": "assets/papers/hla.webp",
-    "image_alt": "Method overview: HLA: Expressive Hybrid Linear Attention via Chunk-Wise Dynamic Mixing"
   },
   {
     "id": "self-aligned-forcing",
