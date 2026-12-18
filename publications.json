@@ -32,6 +32,25 @@
     "image_alt": "Method overview: HLA: Expressive Hybrid Linear Attention via Chunk-Wise Dynamic Mixing"
   },
   {
+    "id": "self-aligned-forcing",
+    "title": "Self-Aligned Forcing: Streaming Video Diffusion with Differentiable Noisy History",
+    "authors": "W Wang, Z Chen, Y Dai, B Li, Y Zhang, H Rahmani, Q Ke, J Cai",
+    "self_index": 1,
+    "year": 2027,
+    "venue": "ICLR",
+    "topic": "generation",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2609.38114",
+      "Project": "https://caesarhhh.github.io/self-aligned-forcing.github.io/"
+    },
+    "cofirst_indices": [
+      0,
+      1
+    ],
+    "image": "assets/papers/self-aligned-forcing.webp",
+    "image_alt": "Method overview: Self-Aligned Forcing: Streaming Video Diffusion with Differentiable Noisy History"
+  },
+  {
     "id": "history-forcing",
     "title": "History Forcing: Distilling History-Dependent Continuations for Long-Horizon Video World Models",
     "authors": "H Kuang, C Wang, Y He, W Wang, Y Zhao, Z Chen, Z Huang, Y Yang, X He, F Chen, B Zhuang",
@@ -50,25 +69,6 @@
     ],
     "image": "https://ziplab.co/History-Forcing-Project-Page/assets/images/overview.webp?v=535083614a0c",
     "image_alt": "History Forcing method overview: distilling history-dependent continuations for long-horizon video world models"
-  },
-  {
-    "id": "self-aligned-forcing",
-    "title": "Self-Aligned Forcing: Streaming Video Diffusion with Differentiable Noisy History",
-    "authors": "W Wang, Z Chen, Y Dai, B Li, Y Zhang, H Rahmani, Q Ke, J Cai",
-    "self_index": 1,
-    "year": 2026,
-    "venue": "arXiv preprint",
-    "topic": "generation",
-    "links": {
-      "Paper": "https://arxiv.org/abs/2609.38114",
-      "Project": "https://caesarhhh.github.io/self-aligned-forcing.github.io/"
-    },
-    "cofirst_indices": [
-      0,
-      1
-    ],
-    "image": "assets/papers/self-aligned-forcing.webp",
-    "image_alt": "Method overview: Self-Aligned Forcing: Streaming Video Diffusion with Differentiable Noisy History"
   },
   {
     "id": "dynamics",
